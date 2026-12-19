@@ -1,0 +1,6 @@
+PyQt5>=5.15.4
+matplotlib>=3.5.0
+numpy>=1.21.0
+jieba>=0.42.1
+wordcloud>=1.8.1
+chardet>=5.0.0

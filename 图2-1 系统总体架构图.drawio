@@ -1,0 +1,81 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="fig2-1-arch" name="图2-1 系统总体架构图">
+    <mxGraphModel dx="1040" dy="649" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="690" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="l1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fontStyle=1;fillColor=#EAF1FB;strokeColor=#9DB7D8;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=8;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;表现层（PyQt5）&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="1000" x="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fontStyle=1;fillColor=#E8F1E2;strokeColor=#9CBF8A;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=8;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;算法层（纯 Python + NumPy，不依赖 Qt）&lt;/font&gt;" vertex="1">
+          <mxGeometry height="180" width="1000" x="60" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fontStyle=1;fillColor=#F2F2F2;strokeColor=#B5B5B5;strokeWidth=1;align=left;verticalAlign=top;spacingLeft=16;spacingTop=8;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;数据层&lt;/font&gt;" vertex="1">
+          <mxGeometry height="150" width="1000" x="60" y="478" as="geometry" />
+        </mxCell>
+        <mxCell id="p0" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="主窗口&lt;br&gt;三栏六标签页" vertex="1">
+          <mxGeometry height="76" width="300" x="80" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="matplotlib 画布&lt;br&gt;热力图 / 树状图等" vertex="1">
+          <mxGeometry height="76" width="300" x="410" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="QThread 后台线程&lt;br&gt;进度与异常信号" vertex="1">
+          <mxGeometry height="76" width="300" x="740" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a0" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="io_utils / preprocess&lt;br&gt;导入 · 编码 · 清洗" vertex="1">
+          <mxGeometry height="98" width="225" x="80" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="tokenizer / analyzer&lt;br&gt;分词 · 词频 · TF-IDF · 关键词" vertex="1">
+          <mxGeometry height="98" width="225" x="325" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="similarity / hierarchy&lt;br&gt;向量 · 余弦 · 聚类" vertex="1">
+          <mxGeometry height="98" width="225" x="570" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="metrics / charts&lt;br&gt;五项指标 · 绘图" vertex="1">
+          <mxGeometry height="98" width="225" x="815" y="308" as="geometry" />
+        </mxCell>
+        <mxCell id="d0" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="SQLite 数据库&lt;br&gt;data/app.db" vertex="1">
+          <mxGeometry height="76" width="300" x="80" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="TXT / CSV 导出&lt;br&gt;UTF-8-SIG" vertex="1">
+          <mxGeometry height="76" width="300" x="410" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="示例语料与停用词表&lt;br&gt;data/" vertex="1">
+          <mxGeometry height="76" width="300" x="740" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="ar1" edge="1" parent="1" source="l1" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#4D4D4D;endArrow=block;strokeColor=#4D4D4D;strokeWidth=1.8;exitX=0.72;exitY=1;entryX=0.72;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="l2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ar1t" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#4D4D4D;fillColor=none;strokeColor=none;strokeWidth=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" value="调用 / 参数" vertex="1">
+          <mxGeometry height="24" width="170" x="794" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="ar2" edge="1" parent="1" source="l2" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#E07B39;endArrow=block;strokeColor=#E07B39;strokeWidth=1.8;exitX=0.42;exitY=0;entryX=0.42;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="l1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ar2t" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#E07B39;fillColor=none;strokeColor=none;strokeWidth=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" value="AnalysisResult / 信号" vertex="1">
+          <mxGeometry height="24" width="268" x="196" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="ar3" edge="1" parent="1" source="l2" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#4D4D4D;endArrow=block;strokeColor=#4D4D4D;strokeWidth=1.8;exitX=0.72;exitY=1;entryX=0.72;entryY=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="l3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ar3t" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#4D4D4D;fillColor=none;strokeColor=none;strokeWidth=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" value="读写 / 导出" vertex="1">
+          <mxGeometry height="24" width="170" x="794" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="ar4" edge="1" parent="1" source="l3" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#E07B39;endArrow=block;strokeColor=#E07B39;strokeWidth=1.8;exitX=0.42;exitY=0;entryX=0.42;entryY=1;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;" target="l2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ar4t" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#E07B39;fillColor=none;strokeColor=none;strokeWidth=1;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;" value="持久化数据 / 文件内容" vertex="1">
+          <mxGeometry height="24" width="268" x="196" y="440" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

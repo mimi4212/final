@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="fig2-2-modules" name="图2-2 系统功能模块图">
+    <mxGraphModel dx="1001" dy="625" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1070" pageHeight="520" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="top" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#FFFFFF;fontStyle=1;fillColor=#2F5597;strokeColor=#2F5597;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="文本智能处理与分析工具" vertex="1">
+          <mxGeometry height="56" width="303" x="400" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="h0" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#1F1F1F;fontStyle=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="&lt;font&gt;文本导入模块&lt;/font&gt;" vertex="1">
+          <mxGeometry height="34" width="250" x="124" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b0" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="io_utils.py&lt;br&gt;TXT / CSV 解析&lt;br&gt;编码兜底 · 粘贴输入" vertex="1">
+          <mxGeometry height="82" width="250" x="124" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#1F1F1F;fontStyle=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="文本清洗模块" vertex="1">
+          <mxGeometry height="34" width="250" x="740" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="preprocess.py&lt;br&gt;全半角归一 · 正则去噪&lt;br&gt;清洗前后对比" vertex="1">
+          <mxGeometry height="82" width="250" x="740" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#1F1F1F;fontStyle=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="词频统计模块" vertex="1">
+          <mxGeometry height="34" width="250" x="124" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="analyzer / tokenizer&lt;br&gt;jieba 分词 · 停用词&lt;br&gt;Counter 词频 · IDF" vertex="1">
+          <mxGeometry height="82" width="250" x="124" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#1F1F1F;fontStyle=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="关键词模块" vertex="1">
+          <mxGeometry height="34" width="250" x="740" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="b3" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="analyzer.py&lt;br&gt;TF-IDF · 位置加权&lt;br&gt;区段系数 β 打分" vertex="1">
+          <mxGeometry height="82" width="250" x="740" y="284" as="geometry" />
+        </mxCell>
+        <mxCell id="h4" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#1F1F1F;fontStyle=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="相似度与聚类" vertex="1">
+          <mxGeometry height="34" width="250" x="124" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="b4" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="similarity / hierarchy&lt;br&gt;TF-IDF 向量 · 余弦&lt;br&gt;平均链接层次聚类" vertex="1">
+          <mxGeometry height="82" width="250" x="124" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="h5" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=19;fontColor=#1F1F1F;fontStyle=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="可视化与导出" vertex="1">
+          <mxGeometry height="34" width="250" x="740" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="b5" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=18;fontColor=#1F1F1F;fillColor=#FFFFFF;strokeColor=#B5B5B5;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;" value="charts / storage&lt;br&gt;8 类图表 · 词云&lt;br&gt;CSV 导出 · SQLite" vertex="1">
+          <mxGeometry height="82" width="250" x="740" y="424" as="geometry" />
+        </mxCell>
+        <mxCell id="g1_yarrsT7pSEB4ZtdGv-11" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;labelPerimeter=1;size=0.5;" value="" vertex="1">
+          <mxGeometry height="280" width="20" x="712" y="144" as="geometry" />
+        </mxCell>
+        <mxCell id="g1_yarrsT7pSEB4ZtdGv-14" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;labelPerimeter=1;size=0.5;flipH=1;legacyAnchorPoints=0;" value="" vertex="1">
+          <mxGeometry height="280" width="20" x="374" y="150" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

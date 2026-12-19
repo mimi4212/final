@@ -1,0 +1,83 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="fig1-1-usecase" name="图1-1 系统用例图">
+    <mxGraphModel dx="1113" dy="694" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#1F1F1F;fillColor=none;strokeColor=#8C8C8C;strokeWidth=1.5;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;labelPosition=center;verticalLabelPosition=middle;" value="" vertex="1">
+          <mxGeometry height="660" width="560" x="320" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_t" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=24;fontColor=#1F1F1F;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;labelPosition=center;verticalLabelPosition=middle;" value="文本智能处理与分析工具" vertex="1">
+          <mxGeometry height="28" width="560" x="320" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="act" parent="1" style="shape=umlActor;html=1;whiteSpace=nowrap;outlineConnect=0;fontFamily=Microsoft YaHei;fontSize=20;verticalLabelPosition=bottom;verticalAlign=top;fillColor=none;strokeColor=#333333;strokeWidth=2;labelPosition=center;align=center;labelPerimeter=1;" value="用户" vertex="1">
+          <mxGeometry height="80" width="46" x="104" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#1F1F1F;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;labelPosition=center;verticalLabelPosition=middle;" value="导入 TXT/CSV 或粘贴文本" vertex="1">
+          <mxGeometry height="54" width="400" x="400" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#1F1F1F;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;labelPosition=center;verticalLabelPosition=middle;" value="文本清洗与停用词过滤" vertex="1">
+          <mxGeometry height="54" width="400" x="400" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#1F1F1F;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;labelPosition=center;verticalLabelPosition=middle;" value="词频统计与高频词可视化" vertex="1">
+          <mxGeometry height="54" width="400" x="400" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#1F1F1F;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;labelPosition=center;verticalLabelPosition=middle;" value="关键词综合打分提取" vertex="1">
+          <mxGeometry height="54" width="400" x="400" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#1F1F1F;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;labelPosition=center;verticalLabelPosition=middle;" value="相似度计算与层次聚类" vertex="1">
+          <mxGeometry height="54" width="400" x="400" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#1F1F1F;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;labelPosition=center;verticalLabelPosition=middle;" value="五项统计指标分析" vertex="1">
+          <mxGeometry height="54" width="400" x="400" y="466" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#1F1F1F;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;labelPosition=center;verticalLabelPosition=middle;" value="词云等图表展示" vertex="1">
+          <mxGeometry height="54" width="400" x="400" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="uc8" parent="1" style="ellipse;html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#1F1F1F;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1;align=center;verticalAlign=middle;spacingLeft=8;spacingTop=6;labelPosition=center;verticalLabelPosition=middle;" value="结果导出与数据库持久化" vertex="1">
+          <mxGeometry height="54" width="400" x="400" y="602" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="act" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#9AA7BD;endArrow=none;strokeColor=#9AA7BD;strokeWidth=1.1;exitX=1;exitY=0.55;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" target="uc1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="act" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#9AA7BD;endArrow=none;strokeColor=#9AA7BD;strokeWidth=1.1;exitX=1;exitY=0.55;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" target="uc2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="act" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#9AA7BD;endArrow=none;strokeColor=#9AA7BD;strokeWidth=1.1;exitX=1;exitY=0.55;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" target="uc3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="act" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#9AA7BD;endArrow=none;strokeColor=#9AA7BD;strokeWidth=1.1;exitX=1;exitY=0.55;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" target="uc4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="act" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#9AA7BD;endArrow=none;strokeColor=#9AA7BD;strokeWidth=1.1;exitX=1;exitY=0.55;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" target="uc5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="act" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#9AA7BD;endArrow=none;strokeColor=#9AA7BD;strokeWidth=1.1;exitX=1;exitY=0.55;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" target="uc6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="act" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#9AA7BD;endArrow=none;strokeColor=#9AA7BD;strokeWidth=1.1;exitX=1;exitY=0.55;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" target="uc7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="act" style="html=1;whiteSpace=wrap;fontFamily=Microsoft YaHei;fontSize=20;fontColor=#9AA7BD;endArrow=none;strokeColor=#9AA7BD;strokeWidth=1.1;exitX=1;exitY=0.55;entryX=0;entryY=0.5;exitDx=0;exitDy=0;entryDx=0;entryDy=0;labelBackgroundColor=#FFFFFF;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" target="uc8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
